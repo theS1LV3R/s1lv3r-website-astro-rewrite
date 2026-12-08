@@ -1,0 +1,9 @@
+{
+  "subject": "acct:sys@silversys.dev",
+  "links": [
+    {
+      "rel": "http://openid.net/specs/connect/1.0/issuer",
+      "href": "https://idm.waow.dev/oauth2/openid/tailscale/.well-known/webfinger"
+    }
+  ]
+}
